@@ -1,0 +1,5 @@
+customer_id,customer_name,email,phone,preferred_category
+CUST-9117,Praveen ,praveen@gmail.com,9542015055,Electronics
+CUST-5010,Christopher,christopher@gmail.com,9542350552,Electronics
+CUST-2025,Arul,arul@gmail.com,9542850553,Kitchen
+CUST-3008,Meera,meera@gmail.com,9542650554,Home Decor

@@ -1,0 +1,8 @@
+product_id,product_name,category,price_inr,stock,subcategory,description
+EL-001,Wireless Bluetooth Earbuds,Electronics,250,50,Wireless Audio,"Bluetooth 5.3, 36h playback, low-latency mode, IPX5"
+EL-003,Portable Power Bank 20000mAh,Electronics,500,60,Power & Charging,"20,000mAh capacity, USB-C fast charging"
+EL-004,Noise Cancelling Headphones,Electronics,280,30,Wireless Audio,"Hybrid active noise cancellation, 36h playback"
+HD-001,Cotton Bedsheet Set,Home Decor,80,35,Bedding,"Queen size, breathable cotton"
+HD-004,Velvet Throw Pillow,Home Decor,90,45,Soft Furnishings,Decorative velvet cushion cover
+KT-001,Stainless Steel Water Bottle,Kitchen,50,80,Drinkware,750ml insulated bottle
+KT-002,Glass Water Bottle,Kitchen,150,90,Drinkware,1ltr insulated Bottle
